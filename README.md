@@ -9,8 +9,9 @@
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
-![ServiceNow](https://img.shields.io/badge/ServiceNow-81B5A1?style=for-the-badge)
-
+<p align="center">
+  <img src="https://img.shields.io/badge/ServiceNow-81B5A1?style=for-the-badge" alt="ServiceNow"/>
+</p>
 <p align="center">
   <a href="https://git.io/streak-stats">
     <img src="https://streak-stats.demolab.com?user=Erodriguez59&theme=tokyonight-duo" alt="GitHub Streak"/>
