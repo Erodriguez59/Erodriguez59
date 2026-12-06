@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/ServiceNow-81B5A1?style=for-the-badge"/>
 </div>
 
-<img src="./divider.gif" width="100%"/>
+<hr>
 
 <p align="center">
   <a href="https://git.io/streak-stats">
