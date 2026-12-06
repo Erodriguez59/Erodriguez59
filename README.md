@@ -12,6 +12,9 @@
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/ServiceNow-81B5A1?style=for-the-badge"/>
 </div>
+
+<hr>
+
 <p align="center">
   <a href="https://git.io/streak-stats">
     <img src="https://streak-stats.demolab.com?user=Erodriguez59&theme=tokyonight-duo" alt="GitHub Streak"/>
