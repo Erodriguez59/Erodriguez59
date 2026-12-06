@@ -12,6 +12,7 @@
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/ServiceNow-81B5A1?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
 </div>
 
 <hr>
@@ -77,7 +78,7 @@ Hey! I'm Erik Rodriguez, a Computer Science student at IU South Bend and an IT C
   </ul>
 </details>
 
-[![My Skills](https://skillicons.dev/icons?i=github,java,nodejs,linux,aws)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=github,java,nodejs,linux,aws,vscode)](https://skillicons.dev)
 <details>
   <summary><b>Tools, Frameworks, Platforms</b></summary>
 
@@ -88,6 +89,7 @@ Hey! I'm Erik Rodriguez, a Computer Science student at IU South Bend and an IT C
     <li>Linux</li>
     <li>AWS **Working on it atm VERY SLOWLY**</li>
     <li>ServiceNow</li>
+    <li>VS Code</li>
   </ul>
 </details>
 
