@@ -39,7 +39,7 @@ Hey! I'm Erik Rodriguez, a Computer Science student at IU South Bend and an IT C
   <summary><b>Languages</b></summary>
 
   <ul>
-    <li>![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) </li>
+    <li>Java</li>
     <li>JavaScript</li>
     <li>C++</li>
     <li>HTML/CSS</li>
