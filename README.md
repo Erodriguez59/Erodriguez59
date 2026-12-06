@@ -1,4 +1,9 @@
-[![GitHub Streak](https://streak-stats.demolab.com?user=Erodriguez59&theme=tokyonight-duo)](https://git.io/streak-stats)
+<p align="center">
+  <a href="https://git.io/streak-stats">
+    <img src="https://streak-stats.demolab.com?user=Erodriguez59&theme=tokyonight-duo" alt="GitHub Streak"/>
+  </a>
+</p>
+
 # README - Summary
 <details>
  <summary>Click to expand of the Summary Section</summary>
