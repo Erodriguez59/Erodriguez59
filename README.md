@@ -89,3 +89,8 @@ Hey! I'm Erik Rodriguez, a Computer Science student at IU South Bend and an IT C
     <li>Software engineering projects</li>
   </ul>
 </details>
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Erodriguez59&show_icons=true&theme=tokyonight"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Erodriguez59&layout=compact&theme=tokyonight"/>
+</p>
