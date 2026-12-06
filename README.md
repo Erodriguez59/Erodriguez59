@@ -1,3 +1,5 @@
+GET /badge/:badgeContent
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 <p align="center">
   <a href="https://git.io/streak-stats">
     <img src="https://streak-stats.demolab.com?user=Erodriguez59&theme=tokyonight-duo" alt="GitHub Streak"/>
