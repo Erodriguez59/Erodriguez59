@@ -118,3 +118,7 @@ Hey! I'm Erik Rodriguez, a Computer Science student at IU South Bend and an IT C
     <li>Software engineering projects</li>
   </ul>
 </details>
+
+<hr>
+
+![](https://komarev.com/ghpvc/?username=Erodriguez59)
