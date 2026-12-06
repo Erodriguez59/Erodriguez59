@@ -1,4 +1,3 @@
-[![My Skills](https://skillicons.dev/icons?i=aws,gcp,azure,react,vue,flutter&perline=3)](https://skillicons.dev)
 <p align="center">
   <a href="https://git.io/streak-stats">
     <img src="https://streak-stats.demolab.com?user=Erodriguez59&theme=tokyonight-duo" alt="GitHub Streak"/>
