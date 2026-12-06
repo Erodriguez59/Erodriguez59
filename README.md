@@ -56,6 +56,7 @@ Hey! I'm Erik Rodriguez, a Computer Science student at IU South Bend and an IT C
   </ul>
 </details>
 
+[![My Skills](https://skillicons.dev/icons?i=github,java,linux,aws)](https://skillicons.dev)
 <details>
   <summary><b>Tools, Frameworks, Platforms</b></summary>
 
