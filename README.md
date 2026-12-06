@@ -1,3 +1,4 @@
+[![GitHub Streak](https://streak-stats.demolab.com?user=Erodriguez59&theme=tokyonight-duo)](https://git.io/streak-stats)
 # README - Summary
 <details>
  <summary>Click to expand of the Summary Section</summary>
